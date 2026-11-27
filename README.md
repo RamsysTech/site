@@ -1,2 +1,2 @@
 link
-https://ramsystech.github.io/site/
+https://ramsys.pages.dev/
